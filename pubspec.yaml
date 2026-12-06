@@ -1,0 +1,33 @@
+name: svenska_dagligen
+description: Daily Swedish, Ukrainian and Indonesian practice.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_local_notifications:
+    path: third_party/flutter_local_notifications
+  flutter_timezone: ^5.1.0
+  package_info_plus: ^10.2.2
+  path: ^1.9.1
+  sqflite: ^2.4.3
+  timezone: ^0.11.1
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+  sqflite_common_ffi: 2.3.6
+  sqlite3: ">=2.7.6 <3.0.0"
+
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/words.json
+    - assets/words-uk.json
+    - assets/words-id.json

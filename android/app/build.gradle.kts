@@ -1,0 +1,61 @@
+plugins {
+    id("com.android.application")
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
+    id("dev.flutter.flutter-gradle-plugin")
+}
+
+val releaseKeystore = providers.environmentVariable("SVENSKA_ANDROID_KEYSTORE")
+val releasePasswordFile = providers.environmentVariable("SVENSKA_ANDROID_PASSWORD_FILE")
+
+android {
+    namespace = "com.refoilmiya.wordsteps"
+    compileSdk = maxOf(36, flutter.compileSdkVersion)
+    ndkVersion = flutter.ndkVersion
+
+    compileOptions {
+        isCoreLibraryDesugaringEnabled = true
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    defaultConfig {
+        applicationId = "com.refoilmiya.wordsteps"
+        // You can update the following values to match your application needs.
+        // For more information, see: https://flutter.dev/to/review-gradle-config.
+        minSdk = flutter.minSdkVersion
+        targetSdk = flutter.targetSdkVersion
+        versionCode = flutter.versionCode
+        versionName = flutter.versionName
+    }
+
+    if (releaseKeystore.isPresent) {
+        signingConfigs {
+            create("release") {
+                storeFile = file(releaseKeystore.get())
+                val password = file(releasePasswordFile.get()).readText().trim()
+                storePassword = password
+                keyAlias = "svenska-dagligen"
+                keyPassword = password
+            }
+        }
+        buildTypes {
+            release {
+                signingConfig = signingConfigs.getByName("release")
+            }
+        }
+    }
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget = org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_17
+    }
+}
+
+dependencies {
+    coreLibraryDesugaring("com.android.tools:desugar_jdk_libs:2.1.4")
+}
+
+flutter {
+    source = "../.."
+}

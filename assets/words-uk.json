@@ -1,0 +1,247 @@
+[
+  {
+    "id": "uk-001",
+    "word": "привіт",
+    "partOfSpeech": "expression",
+    "gloss": "hi",
+    "example": "Привіт, як справи?"
+  },
+  {
+    "id": "uk-002",
+    "word": "дякую",
+    "partOfSpeech": "expression",
+    "gloss": "thank you",
+    "example": "Дякую за допомогу."
+  },
+  {
+    "id": "uk-003",
+    "word": "будь ласка",
+    "partOfSpeech": "expression",
+    "gloss": "please / you’re welcome",
+    "example": "Повторіть, будь ласка."
+  },
+  {
+    "id": "uk-004",
+    "word": "так",
+    "partOfSpeech": "adverb",
+    "gloss": "yes",
+    "example": "Так, я тут."
+  },
+  {
+    "id": "uk-005",
+    "word": "ні",
+    "partOfSpeech": "adverb",
+    "gloss": "no",
+    "example": "Ні, я не знаю."
+  },
+  {
+    "id": "uk-006",
+    "word": "добрий день",
+    "partOfSpeech": "expression",
+    "gloss": "hello / good afternoon",
+    "example": "Добрий день, пані Олено."
+  },
+  {
+    "id": "uk-007",
+    "word": "до побачення",
+    "partOfSpeech": "expression",
+    "gloss": "goodbye",
+    "example": "До побачення, пане Андрію."
+  },
+  {
+    "id": "uk-008",
+    "word": "вибачте",
+    "partOfSpeech": "expression",
+    "gloss": "excuse me / sorry",
+    "example": "Вибачте, де аптека?"
+  },
+  {
+    "id": "uk-009",
+    "word": "добре",
+    "partOfSpeech": "adverb",
+    "gloss": "well / okay",
+    "example": "Усе добре."
+  },
+  {
+    "id": "uk-010",
+    "word": "зараз",
+    "partOfSpeech": "adverb",
+    "gloss": "now",
+    "example": "Я зараз удома."
+  },
+  {
+    "id": "uk-011",
+    "word": "вода",
+    "partOfSpeech": "noun",
+    "gloss": "water",
+    "example": "Ось ваша вода."
+  },
+  {
+    "id": "uk-012",
+    "word": "хліб",
+    "partOfSpeech": "noun",
+    "gloss": "bread",
+    "example": "Я купую хліб."
+  },
+  {
+    "id": "uk-013",
+    "word": "чай",
+    "partOfSpeech": "noun",
+    "gloss": "tea",
+    "example": "Вона п’є чай."
+  },
+  {
+    "id": "uk-014",
+    "word": "кава",
+    "partOfSpeech": "noun",
+    "gloss": "coffee",
+    "example": "Кава ще гаряча."
+  },
+  {
+    "id": "uk-015",
+    "word": "яблуко",
+    "partOfSpeech": "noun",
+    "gloss": "apple",
+    "example": "Я їм яблуко."
+  },
+  {
+    "id": "uk-016",
+    "word": "дім",
+    "partOfSpeech": "noun",
+    "gloss": "home / house",
+    "example": "Це мій дім."
+  },
+  {
+    "id": "uk-017",
+    "word": "двері",
+    "partOfSpeech": "noun",
+    "gloss": "door",
+    "example": "Двері відчинені."
+  },
+  {
+    "id": "uk-018",
+    "word": "ключ",
+    "partOfSpeech": "noun",
+    "gloss": "key",
+    "example": "Ключ на столі."
+  },
+  {
+    "id": "uk-019",
+    "word": "стіл",
+    "partOfSpeech": "noun",
+    "gloss": "table",
+    "example": "Тут стоїть стіл."
+  },
+  {
+    "id": "uk-020",
+    "word": "книга",
+    "partOfSpeech": "noun",
+    "gloss": "book",
+    "example": "Ця книга цікава."
+  },
+  {
+    "id": "uk-021",
+    "word": "автобус",
+    "partOfSpeech": "noun",
+    "gloss": "bus",
+    "example": "Автобус уже тут."
+  },
+  {
+    "id": "uk-022",
+    "word": "поїзд",
+    "partOfSpeech": "noun",
+    "gloss": "train",
+    "example": "Поїзд їде до Львова."
+  },
+  {
+    "id": "uk-023",
+    "word": "квиток",
+    "partOfSpeech": "noun",
+    "gloss": "ticket",
+    "example": "Мені потрібен квиток."
+  },
+  {
+    "id": "uk-024",
+    "word": "вулиця",
+    "partOfSpeech": "noun",
+    "gloss": "street",
+    "example": "Це тиха вулиця."
+  },
+  {
+    "id": "uk-025",
+    "word": "зупинка",
+    "partOfSpeech": "noun",
+    "gloss": "stop (bus or tram)",
+    "example": "Де найближча зупинка?"
+  },
+  {
+    "id": "uk-026",
+    "word": "магазин",
+    "partOfSpeech": "noun",
+    "gloss": "shop / store",
+    "example": "Там є магазин."
+  },
+  {
+    "id": "uk-027",
+    "word": "ціна",
+    "partOfSpeech": "noun",
+    "gloss": "price",
+    "example": "Яка ціна?"
+  },
+  {
+    "id": "uk-028",
+    "word": "скільки",
+    "partOfSpeech": "question word",
+    "gloss": "how much / how many",
+    "example": "Скільки це коштує?"
+  },
+  {
+    "id": "uk-029",
+    "word": "тут",
+    "partOfSpeech": "adverb",
+    "gloss": "here",
+    "example": "Почекай тут."
+  },
+  {
+    "id": "uk-030",
+    "word": "там",
+    "partOfSpeech": "adverb",
+    "gloss": "there",
+    "example": "Там є вільне місце."
+  },
+  {
+    "id": "uk-031",
+    "word": "читати",
+    "partOfSpeech": "verb",
+    "gloss": "to read",
+    "example": "Я люблю читати."
+  },
+  {
+    "id": "uk-032",
+    "word": "говорити",
+    "partOfSpeech": "verb",
+    "gloss": "to speak",
+    "example": "Вона хоче говорити українською."
+  },
+  {
+    "id": "uk-033",
+    "word": "їсти",
+    "partOfSpeech": "verb",
+    "gloss": "to eat",
+    "example": "Хочеш їсти?"
+  },
+  {
+    "id": "uk-034",
+    "word": "пити",
+    "partOfSpeech": "verb",
+    "gloss": "to drink",
+    "example": "Треба пити більше води."
+  },
+  {
+    "id": "uk-035",
+    "word": "купити",
+    "partOfSpeech": "verb",
+    "gloss": "to buy",
+    "example": "Я хочу купити молоко."
+  }
+]

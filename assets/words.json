@@ -1,0 +1,1738 @@
+[
+  {
+    "id": "sv-036",
+    "word": "hitta",
+    "partOfSpeech": "verb",
+    "gloss": "to find",
+    "example": "Jag hittar inte min telefon."
+  },
+  {
+    "id": "sv-037",
+    "word": "vänta",
+    "partOfSpeech": "verb",
+    "gloss": "to wait",
+    "example": "Jag väntar på bussen."
+  },
+  {
+    "id": "sv-038",
+    "word": "biljett",
+    "partOfSpeech": "noun",
+    "gloss": "a ticket",
+    "example": "Jag köper en biljett.",
+    "article": "en"
+  },
+  {
+    "id": "sv-039",
+    "word": "nyckel",
+    "partOfSpeech": "noun",
+    "gloss": "a key",
+    "example": "Min nyckel ligger på bordet.",
+    "article": "en"
+  },
+  {
+    "id": "sv-040",
+    "word": "sen",
+    "partOfSpeech": "adjective",
+    "gloss": "late",
+    "example": "Bussen är sen."
+  },
+  {
+    "id": "sv-041",
+    "word": "hämta",
+    "partOfSpeech": "verb",
+    "gloss": "to pick up",
+    "example": "Jag hämtar barnen klockan fyra."
+  },
+  {
+    "id": "sv-042",
+    "word": "lämna",
+    "partOfSpeech": "verb",
+    "gloss": "to leave or drop off",
+    "example": "Jag lämnar nyckeln här."
+  },
+  {
+    "id": "sv-043",
+    "word": "påse",
+    "partOfSpeech": "noun",
+    "gloss": "a bag",
+    "example": "Vill du ha en påse?",
+    "article": "en"
+  },
+  {
+    "id": "sv-044",
+    "word": "paket",
+    "partOfSpeech": "noun",
+    "gloss": "a parcel",
+    "example": "Jag hämtar ett paket.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-045",
+    "word": "betala",
+    "partOfSpeech": "verb",
+    "gloss": "to pay",
+    "example": "Kan jag betala med kort?"
+  },
+  {
+    "id": "sv-046",
+    "word": "fråga",
+    "partOfSpeech": "verb",
+    "gloss": "to ask",
+    "example": "Jag frågar min lärare."
+  },
+  {
+    "id": "sv-047",
+    "word": "svara",
+    "partOfSpeech": "verb",
+    "gloss": "to answer",
+    "example": "Hon svarar på min fråga."
+  },
+  {
+    "id": "sv-048",
+    "word": "behöva",
+    "partOfSpeech": "verb",
+    "gloss": "to need",
+    "example": "Jag behöver hjälp."
+  },
+  {
+    "id": "sv-049",
+    "word": "tid",
+    "partOfSpeech": "noun",
+    "gloss": "an appointment",
+    "example": "Jag har en tid hos läkaren.",
+    "article": "en"
+  },
+  {
+    "id": "sv-050",
+    "word": "kö",
+    "partOfSpeech": "noun",
+    "gloss": "a queue",
+    "example": "Det är lång kö i affären.",
+    "article": "en"
+  },
+  {
+    "id": "sv-051",
+    "word": "hinna",
+    "partOfSpeech": "verb",
+    "gloss": "to have time to",
+    "example": "Jag hinner äta före mötet."
+  },
+  {
+    "id": "sv-052",
+    "word": "glömma",
+    "partOfSpeech": "verb",
+    "gloss": "to forget",
+    "example": "Jag glömmer ofta min nyckel."
+  },
+  {
+    "id": "sv-053",
+    "word": "möte",
+    "partOfSpeech": "noun",
+    "gloss": "a meeting",
+    "example": "Vi har ett möte på måndag.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-054",
+    "word": "kort",
+    "partOfSpeech": "noun",
+    "gloss": "a card",
+    "example": "Jag har mitt kort i väskan.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-055",
+    "word": "buss",
+    "partOfSpeech": "noun",
+    "gloss": "a bus",
+    "example": "Jag tar en buss till skolan.",
+    "article": "en"
+  },
+  {
+    "id": "sv-056",
+    "word": "byta",
+    "partOfSpeech": "verb",
+    "gloss": "to change",
+    "example": "Jag byter buss här."
+  },
+  {
+    "id": "sv-057",
+    "word": "öppna",
+    "partOfSpeech": "verb",
+    "gloss": "to open",
+    "example": "Kan du öppna dörren?"
+  },
+  {
+    "id": "sv-058",
+    "word": "stänga",
+    "partOfSpeech": "verb",
+    "gloss": "to close",
+    "example": "Jag stänger fönstret."
+  },
+  {
+    "id": "sv-059",
+    "word": "dörr",
+    "partOfSpeech": "noun",
+    "gloss": "a door",
+    "example": "Dörren är öppen.",
+    "article": "en"
+  },
+  {
+    "id": "sv-060",
+    "word": "klar",
+    "partOfSpeech": "adjective",
+    "gloss": "ready",
+    "example": "Jag är klar nu."
+  },
+  {
+    "id": "sv-061",
+    "word": "låna",
+    "partOfSpeech": "verb",
+    "gloss": "to borrow",
+    "example": "Kan jag låna en penna?"
+  },
+  {
+    "id": "sv-062",
+    "word": "följa",
+    "partOfSpeech": "verb",
+    "gloss": "to follow",
+    "example": "Jag följer kartan."
+  },
+  {
+    "id": "sv-063",
+    "word": "adress",
+    "partOfSpeech": "noun",
+    "gloss": "an address",
+    "example": "Vad är din adress?",
+    "article": "en"
+  },
+  {
+    "id": "sv-064",
+    "word": "brev",
+    "partOfSpeech": "noun",
+    "gloss": "a letter",
+    "example": "Jag skriver ett brev.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-065",
+    "word": "väg",
+    "partOfSpeech": "noun",
+    "gloss": "a way or road",
+    "example": "Vi hittar en väg hem.",
+    "article": "en"
+  },
+  {
+    "id": "sv-066",
+    "word": "rum",
+    "partOfSpeech": "noun",
+    "gloss": "a room",
+    "example": "Vi sitter i ett litet rum.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-067",
+    "word": "granne",
+    "partOfSpeech": "noun",
+    "gloss": "a neighbour",
+    "example": "Jag hälsar på min granne.",
+    "article": "en"
+  },
+  {
+    "id": "sv-068",
+    "word": "affär",
+    "partOfSpeech": "noun",
+    "gloss": "a shop",
+    "example": "Det finns en affär här.",
+    "article": "en"
+  },
+  {
+    "id": "sv-069",
+    "word": "väska",
+    "partOfSpeech": "noun",
+    "gloss": "a bag",
+    "example": "Min väska är tung.",
+    "article": "en"
+  },
+  {
+    "id": "sv-070",
+    "word": "sak",
+    "partOfSpeech": "noun",
+    "gloss": "a thing",
+    "example": "Jag ska köpa en sak.",
+    "article": "en"
+  },
+  {
+    "id": "sv-001",
+    "word": "meddela",
+    "partOfSpeech": "verb",
+    "gloss": "to let someone know",
+    "example": "Kan du meddela mig om bussen blir sen?",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-002",
+    "word": "ersättning",
+    "partOfSpeech": "noun",
+    "gloss": "compensation",
+    "example": "Du kan ansöka om ersättning för den inställda resan.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-003",
+    "word": "tillgänglig",
+    "partOfSpeech": "adjective",
+    "gloss": "available",
+    "example": "Läkaren är tillgänglig efter klockan två.",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-004",
+    "word": "ärende",
+    "partOfSpeech": "noun",
+    "gloss": "a matter or case being handled",
+    "example": "Handläggaren ringer i morgon om ditt ärende.",
+    "article": "ett",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-005",
+    "word": "bekräfta",
+    "partOfSpeech": "verb",
+    "gloss": "to confirm",
+    "example": "Bekräfta tiden genom att svara på meddelandet.",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-006",
+    "word": "avgift",
+    "partOfSpeech": "noun",
+    "gloss": "a fee",
+    "example": "Du betalar en avgift för besöket.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-007",
+    "word": "ansökan",
+    "partOfSpeech": "noun",
+    "gloss": "an application",
+    "example": "Jag behöver skicka in min ansökan före fredag.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-008",
+    "word": "registrera",
+    "partOfSpeech": "verb",
+    "gloss": "to register",
+    "example": "Du behöver registrera ditt nya kort i appen.",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-009",
+    "word": "komplettera",
+    "partOfSpeech": "verb",
+    "gloss": "to add missing information",
+    "example": "Jag behöver komplettera min ansökan med ett intyg.",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-010",
+    "word": "boka",
+    "partOfSpeech": "verb",
+    "gloss": "to book",
+    "example": "Jag vill boka en tid på vårdcentralen.",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-011",
+    "word": "avboka",
+    "partOfSpeech": "verb",
+    "gloss": "to cancel a booking",
+    "example": "Jag måste avboka tiden eftersom jag jobbar då.",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-012",
+    "word": "omboka",
+    "partOfSpeech": "verb",
+    "gloss": "to reschedule",
+    "example": "Kan jag omboka besöket till nästa vecka?",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-013",
+    "word": "giltig",
+    "partOfSpeech": "adjective",
+    "gloss": "valid",
+    "example": "Din biljett är giltig till klockan tre.",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-014",
+    "word": "recept",
+    "partOfSpeech": "noun",
+    "gloss": "a prescription",
+    "example": "Läkaren skrev ut ett recept på medicinen.",
+    "article": "ett",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-015",
+    "word": "förlänga",
+    "partOfSpeech": "verb",
+    "gloss": "to extend",
+    "example": "Kan jag förlänga parkeringen med tio minuter?",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-016",
+    "word": "ombud",
+    "partOfSpeech": "noun",
+    "gloss": "a representative or agent",
+    "example": "Min syster är mitt ombud och får prata med banken åt mig.",
+    "article": "ett",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-017",
+    "word": "leverans",
+    "partOfSpeech": "noun",
+    "gloss": "a delivery",
+    "example": "Vi väntar på en leverans mellan två och fyra.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-018",
+    "word": "förnya",
+    "partOfSpeech": "verb",
+    "gloss": "to renew",
+    "example": "Jag behöver förnya mitt pass före resan.",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-019",
+    "word": "remiss",
+    "partOfSpeech": "noun",
+    "gloss": "a medical referral",
+    "example": "Vårdcentralen skickade en remiss till en specialist.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-020",
+    "word": "kallelse",
+    "partOfSpeech": "noun",
+    "gloss": "an appointment notice",
+    "example": "Jag fick en kallelse till ett besök på sjukhuset.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-021",
+    "word": "återbud",
+    "partOfSpeech": "noun",
+    "gloss": "notice of cancellation",
+    "example": "Om du inte kan komma, lämna återbud senast dagen före.",
+    "article": "ett",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-022",
+    "word": "påminnelse",
+    "partOfSpeech": "noun",
+    "gloss": "a reminder",
+    "example": "Jag fick en påminnelse om besöket i går.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-023",
+    "word": "apotek",
+    "partOfSpeech": "noun",
+    "gloss": "a pharmacy",
+    "example": "Det finns ett apotek bredvid mataffären.",
+    "article": "ett",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-024",
+    "word": "intyg",
+    "partOfSpeech": "noun",
+    "gloss": "a certificate or written proof",
+    "example": "Arbetsgivaren vill ha ett intyg från läkaren.",
+    "article": "ett",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-025",
+    "word": "vårdcentral",
+    "partOfSpeech": "noun",
+    "gloss": "a primary care clinic",
+    "example": "Det finns en vårdcentral nära stationen.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-026",
+    "word": "försening",
+    "partOfSpeech": "noun",
+    "gloss": "a delay",
+    "example": "På grund av en försening kommer tåget först klockan sex.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-027",
+    "word": "faktura",
+    "partOfSpeech": "noun",
+    "gloss": "an invoice",
+    "example": "Jag fick en faktura för arbetet i köket.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-028",
+    "word": "mottagning",
+    "partOfSpeech": "noun",
+    "gloss": "a clinic or outpatient department",
+    "example": "Uppföljningen sker på samma mottagning som sist.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-029",
+    "word": "retur",
+    "partOfSpeech": "noun",
+    "gloss": "a return of goods",
+    "example": "Alla returer måste registreras på butikens webbplats.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-030",
+    "word": "blankett",
+    "partOfSpeech": "noun",
+    "gloss": "a form",
+    "example": "Fyll i blanketten och lämna den i receptionen.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-031",
+    "word": "kvitto",
+    "partOfSpeech": "noun",
+    "gloss": "a receipt",
+    "example": "Spara kvittot om du vill byta skorna.",
+    "article": "ett",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-032",
+    "word": "återbetalning",
+    "partOfSpeech": "noun",
+    "gloss": "a refund",
+    "example": "Du kan få en återbetalning om resan ställs in.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-033",
+    "word": "fullmakt",
+    "partOfSpeech": "noun",
+    "gloss": "a written authorization",
+    "example": "Min pappa har gett mig en fullmakt att sköta hans bankärenden.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-034",
+    "word": "legitimation",
+    "partOfSpeech": "noun",
+    "gloss": "a form of identification",
+    "example": "Visa legitimation när du hämtar paketet.",
+    "article": "en",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-035",
+    "word": "reklamera",
+    "partOfSpeech": "verb",
+    "gloss": "to make a complaint about faulty goods",
+    "example": "Jag vill reklamera jackan eftersom dragkedjan gick sönder första dagen.",
+    "availableForStudy": false
+  },
+  {
+    "id": "sv-071",
+    "word": "hållplats",
+    "partOfSpeech": "noun",
+    "gloss": "a bus or tram stop",
+    "example": "Vi väntar vid nästa hållplats.",
+    "article": "en"
+  },
+  {
+    "id": "sv-072",
+    "word": "station",
+    "partOfSpeech": "noun",
+    "gloss": "a station",
+    "example": "Vilken station ska vi gå av vid?",
+    "article": "en"
+  },
+  {
+    "id": "sv-073",
+    "word": "tåg",
+    "partOfSpeech": "noun",
+    "gloss": "a train",
+    "example": "Mitt tåg går om fem minuter.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-074",
+    "word": "spår",
+    "partOfSpeech": "noun",
+    "gloss": "a railway track",
+    "example": "Tåget till Malmö går från spår fyra.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-075",
+    "word": "resa",
+    "partOfSpeech": "verb",
+    "gloss": "to travel",
+    "example": "Vi reser hem på söndag."
+  },
+  {
+    "id": "sv-076",
+    "word": "kliva av",
+    "partOfSpeech": "verb",
+    "gloss": "to get off",
+    "example": "Vi kliver av efter bron."
+  },
+  {
+    "id": "sv-077",
+    "word": "gå på",
+    "partOfSpeech": "verb",
+    "gloss": "to get on board",
+    "example": "Vi går på bussen vid torget."
+  },
+  {
+    "id": "sv-078",
+    "word": "säte",
+    "partOfSpeech": "noun",
+    "gloss": "a seat",
+    "example": "Är sätet bredvid dig ledigt?",
+    "article": "ett"
+  },
+  {
+    "id": "sv-079",
+    "word": "ledig",
+    "partOfSpeech": "adjective",
+    "gloss": "free to use",
+    "example": "Är den här stolen ledig?"
+  },
+  {
+    "id": "sv-080",
+    "word": "full",
+    "partOfSpeech": "adjective",
+    "gloss": "full",
+    "example": "Bussen är redan full."
+  },
+  {
+    "id": "sv-081",
+    "word": "cykel",
+    "partOfSpeech": "noun",
+    "gloss": "a bicycle",
+    "example": "Min cykel står utanför huset.",
+    "article": "en"
+  },
+  {
+    "id": "sv-082",
+    "word": "hjälm",
+    "partOfSpeech": "noun",
+    "gloss": "a helmet",
+    "example": "Glöm inte hjälmen när du cyklar.",
+    "article": "en"
+  },
+  {
+    "id": "sv-083",
+    "word": "svänga",
+    "partOfSpeech": "verb",
+    "gloss": "to turn",
+    "example": "Sväng vänster efter skolan."
+  },
+  {
+    "id": "sv-084",
+    "word": "korsa",
+    "partOfSpeech": "verb",
+    "gloss": "to cross",
+    "example": "Vi korsar gatan vid trafikljuset."
+  },
+  {
+    "id": "sv-085",
+    "word": "hörn",
+    "partOfSpeech": "noun",
+    "gloss": "a corner",
+    "example": "Apoteket ligger runt hörnet.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-086",
+    "word": "bro",
+    "partOfSpeech": "noun",
+    "gloss": "a bridge",
+    "example": "Vi går över bron tillsammans.",
+    "article": "en"
+  },
+  {
+    "id": "sv-087",
+    "word": "nära",
+    "partOfSpeech": "adverb",
+    "gloss": "nearby",
+    "example": "Barnens skola ligger nära."
+  },
+  {
+    "id": "sv-088",
+    "word": "långt",
+    "partOfSpeech": "adverb",
+    "gloss": "far",
+    "example": "Är det långt till stranden?"
+  },
+  {
+    "id": "sv-089",
+    "word": "trappa",
+    "partOfSpeech": "noun",
+    "gloss": "a staircase",
+    "example": "Ta trappan till andra våningen.",
+    "article": "en"
+  },
+  {
+    "id": "sv-090",
+    "word": "hiss",
+    "partOfSpeech": "noun",
+    "gloss": "a lift",
+    "example": "Hissen är trasig i dag.",
+    "article": "en"
+  },
+  {
+    "id": "sv-091",
+    "word": "våning",
+    "partOfSpeech": "noun",
+    "gloss": "a storey",
+    "example": "Vi bor på tredje våningen.",
+    "article": "en"
+  },
+  {
+    "id": "sv-092",
+    "word": "port",
+    "partOfSpeech": "noun",
+    "gloss": "a building entrance door",
+    "example": "Porten är låst efter klockan nio.",
+    "article": "en"
+  },
+  {
+    "id": "sv-093",
+    "word": "låsa",
+    "partOfSpeech": "verb",
+    "gloss": "to lock",
+    "example": "Kan du låsa dörren?"
+  },
+  {
+    "id": "sv-094",
+    "word": "ringa på",
+    "partOfSpeech": "verb",
+    "gloss": "to ring the doorbell",
+    "example": "Ring på när du kommer."
+  },
+  {
+    "id": "sv-095",
+    "word": "hyra",
+    "partOfSpeech": "noun",
+    "gloss": "rent",
+    "example": "Jag betalar hyran varje månad.",
+    "article": "en"
+  },
+  {
+    "id": "sv-096",
+    "word": "flytta",
+    "partOfSpeech": "verb",
+    "gloss": "to move home",
+    "example": "Vi ska flytta till Örebro."
+  },
+  {
+    "id": "sv-097",
+    "word": "kök",
+    "partOfSpeech": "noun",
+    "gloss": "a kitchen",
+    "example": "Vi dricker kaffe i köket.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-098",
+    "word": "spis",
+    "partOfSpeech": "noun",
+    "gloss": "a stove",
+    "example": "Stäng av spisen när du går.",
+    "article": "en"
+  },
+  {
+    "id": "sv-099",
+    "word": "ugn",
+    "partOfSpeech": "noun",
+    "gloss": "an oven",
+    "example": "Brödet är snart klart i ugnen.",
+    "article": "en"
+  },
+  {
+    "id": "sv-100",
+    "word": "kylskåp",
+    "partOfSpeech": "noun",
+    "gloss": "a fridge",
+    "example": "Ställ mjölken i kylskåpet.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-101",
+    "word": "frys",
+    "partOfSpeech": "noun",
+    "gloss": "a freezer",
+    "example": "Glassen ligger i frysen.",
+    "article": "en"
+  },
+  {
+    "id": "sv-102",
+    "word": "diskbänk",
+    "partOfSpeech": "noun",
+    "gloss": "a kitchen sink and counter",
+    "example": "Glasen står på diskbänken.",
+    "article": "en"
+  },
+  {
+    "id": "sv-103",
+    "word": "diska",
+    "partOfSpeech": "verb",
+    "gloss": "to wash the dishes",
+    "example": "Jag diskar medan du torkar bordet."
+  },
+  {
+    "id": "sv-104",
+    "word": "städa",
+    "partOfSpeech": "verb",
+    "gloss": "to clean",
+    "example": "Vi städar köket varje fredag."
+  },
+  {
+    "id": "sv-105",
+    "word": "sopa",
+    "partOfSpeech": "verb",
+    "gloss": "to sweep",
+    "example": "Jag sopar golvet efter frukosten."
+  },
+  {
+    "id": "sv-106",
+    "word": "tvätta",
+    "partOfSpeech": "verb",
+    "gloss": "to wash",
+    "example": "Vi tvättar kläder på lördagar."
+  },
+  {
+    "id": "sv-107",
+    "word": "torka",
+    "partOfSpeech": "verb",
+    "gloss": "to dry",
+    "example": "Kan du torka glasen?"
+  },
+  {
+    "id": "sv-108",
+    "word": "handduk",
+    "partOfSpeech": "noun",
+    "gloss": "a towel",
+    "example": "Ta en ren handduk efter duschen.",
+    "article": "en"
+  },
+  {
+    "id": "sv-109",
+    "word": "ren",
+    "partOfSpeech": "adjective",
+    "gloss": "clean",
+    "example": "Finns det en ren skjorta?"
+  },
+  {
+    "id": "sv-110",
+    "word": "smutsig",
+    "partOfSpeech": "adjective",
+    "gloss": "dirty",
+    "example": "Skorna blev smutsiga i regnet."
+  },
+  {
+    "id": "sv-111",
+    "word": "lista",
+    "partOfSpeech": "noun",
+    "gloss": "a list",
+    "example": "Skriv upp mjölk på listan.",
+    "article": "en"
+  },
+  {
+    "id": "sv-112",
+    "word": "korg",
+    "partOfSpeech": "noun",
+    "gloss": "a basket",
+    "example": "Jag lägger brödet i korgen.",
+    "article": "en"
+  },
+  {
+    "id": "sv-113",
+    "word": "hylla",
+    "partOfSpeech": "noun",
+    "gloss": "a shelf",
+    "example": "Ris finns på översta hyllan.",
+    "article": "en"
+  },
+  {
+    "id": "sv-114",
+    "word": "kassa",
+    "partOfSpeech": "noun",
+    "gloss": "a checkout",
+    "example": "Vi betalar i kassan vid dörren.",
+    "article": "en"
+  },
+  {
+    "id": "sv-115",
+    "word": "pris",
+    "partOfSpeech": "noun",
+    "gloss": "a price",
+    "example": "Priset står på skylten.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-116",
+    "word": "billig",
+    "partOfSpeech": "adjective",
+    "gloss": "inexpensive",
+    "example": "Bananerna är billiga den här veckan."
+  },
+  {
+    "id": "sv-117",
+    "word": "dyr",
+    "partOfSpeech": "adjective",
+    "gloss": "expensive",
+    "example": "Den jackan är för dyr."
+  },
+  {
+    "id": "sv-118",
+    "word": "rabatt",
+    "partOfSpeech": "noun",
+    "gloss": "a discount",
+    "example": "Du får rabatt om du visar kortet.",
+    "article": "en"
+  },
+  {
+    "id": "sv-119",
+    "word": "kosta",
+    "partOfSpeech": "verb",
+    "gloss": "to cost",
+    "example": "Vad kostar ett kilo äpplen?"
+  },
+  {
+    "id": "sv-120",
+    "word": "väga",
+    "partOfSpeech": "verb",
+    "gloss": "to weigh",
+    "example": "Kan du väga påsen med potatis?"
+  },
+  {
+    "id": "sv-121",
+    "word": "välja",
+    "partOfSpeech": "verb",
+    "gloss": "to choose",
+    "example": "Du får välja vilken färg du vill."
+  },
+  {
+    "id": "sv-122",
+    "word": "prova",
+    "partOfSpeech": "verb",
+    "gloss": "to try on",
+    "example": "Får jag prova de här byxorna?"
+  },
+  {
+    "id": "sv-123",
+    "word": "storlek",
+    "partOfSpeech": "noun",
+    "gloss": "a size",
+    "example": "Finns tröjan i min storlek?",
+    "article": "en"
+  },
+  {
+    "id": "sv-124",
+    "word": "passa",
+    "partOfSpeech": "verb",
+    "gloss": "to fit",
+    "example": "De här skorna passar mig bra."
+  },
+  {
+    "id": "sv-125",
+    "word": "jacka",
+    "partOfSpeech": "noun",
+    "gloss": "a jacket",
+    "example": "Ta med jackan i kväll.",
+    "article": "en"
+  },
+  {
+    "id": "sv-126",
+    "word": "ficka",
+    "partOfSpeech": "noun",
+    "gloss": "a pocket",
+    "example": "Mobilen ligger i min vänstra ficka.",
+    "article": "en"
+  },
+  {
+    "id": "sv-127",
+    "word": "par",
+    "partOfSpeech": "noun",
+    "gloss": "a pair",
+    "example": "Jag behöver ett par nya strumpor.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-128",
+    "word": "flaska",
+    "partOfSpeech": "noun",
+    "gloss": "a bottle",
+    "example": "Fyll flaskan med kallt vatten.",
+    "article": "en"
+  },
+  {
+    "id": "sv-129",
+    "word": "burk",
+    "partOfSpeech": "noun",
+    "gloss": "a jar",
+    "example": "Kan du öppna burken med sylt?",
+    "article": "en"
+  },
+  {
+    "id": "sv-130",
+    "word": "smaka",
+    "partOfSpeech": "verb",
+    "gloss": "to taste",
+    "example": "Vill du smaka på soppan?"
+  },
+  {
+    "id": "sv-131",
+    "word": "skära",
+    "partOfSpeech": "verb",
+    "gloss": "to cut",
+    "example": "Skär gurkan i små bitar."
+  },
+  {
+    "id": "sv-132",
+    "word": "skala",
+    "partOfSpeech": "verb",
+    "gloss": "to peel",
+    "example": "Jag skalar potatisen till middagen."
+  },
+  {
+    "id": "sv-133",
+    "word": "koka",
+    "partOfSpeech": "verb",
+    "gloss": "to boil",
+    "example": "Koka äggen i sju minuter."
+  },
+  {
+    "id": "sv-134",
+    "word": "steka",
+    "partOfSpeech": "verb",
+    "gloss": "to pan-fry",
+    "example": "Vi steker fisken i lite smör."
+  },
+  {
+    "id": "sv-135",
+    "word": "hälla",
+    "partOfSpeech": "verb",
+    "gloss": "to pour",
+    "example": "Häll lite mjölk i kaffet."
+  },
+  {
+    "id": "sv-136",
+    "word": "blanda",
+    "partOfSpeech": "verb",
+    "gloss": "to mix",
+    "example": "Blanda mjölet med vattnet."
+  },
+  {
+    "id": "sv-137",
+    "word": "tallrik",
+    "partOfSpeech": "noun",
+    "gloss": "a plate",
+    "example": "Lägg smörgåsen på en tallrik.",
+    "article": "en"
+  },
+  {
+    "id": "sv-138",
+    "word": "sked",
+    "partOfSpeech": "noun",
+    "gloss": "a spoon",
+    "example": "Jag behöver en sked till soppan.",
+    "article": "en"
+  },
+  {
+    "id": "sv-139",
+    "word": "gaffel",
+    "partOfSpeech": "noun",
+    "gloss": "a fork",
+    "example": "Vill du ha en gaffel till salladen?",
+    "article": "en"
+  },
+  {
+    "id": "sv-140",
+    "word": "kniv",
+    "partOfSpeech": "noun",
+    "gloss": "a knife",
+    "example": "Den här kniven är vass.",
+    "article": "en"
+  },
+  {
+    "id": "sv-141",
+    "word": "hungrig",
+    "partOfSpeech": "adjective",
+    "gloss": "hungry",
+    "example": "Jag blir hungrig efter jobbet."
+  },
+  {
+    "id": "sv-142",
+    "word": "törstig",
+    "partOfSpeech": "adjective",
+    "gloss": "thirsty",
+    "example": "Är du törstig efter promenaden?"
+  },
+  {
+    "id": "sv-143",
+    "word": "mätt",
+    "partOfSpeech": "adjective",
+    "gloss": "full after eating",
+    "example": "Tack, jag är redan mätt."
+  },
+  {
+    "id": "sv-144",
+    "word": "frukost",
+    "partOfSpeech": "noun",
+    "gloss": "breakfast",
+    "example": "Vi äter frukost klockan sju.",
+    "article": "en"
+  },
+  {
+    "id": "sv-145",
+    "word": "mellanmål",
+    "partOfSpeech": "noun",
+    "gloss": "a snack between meals",
+    "example": "Barnen får mellanmål efter skolan.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-146",
+    "word": "rast",
+    "partOfSpeech": "noun",
+    "gloss": "a break",
+    "example": "Vi tar rast efter lektionen.",
+    "article": "en"
+  },
+  {
+    "id": "sv-147",
+    "word": "schema",
+    "partOfSpeech": "noun",
+    "gloss": "a timetable",
+    "example": "Mitt nya schema börjar gälla på måndag.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-148",
+    "word": "lektion",
+    "partOfSpeech": "noun",
+    "gloss": "a lesson",
+    "example": "Nästa lektion börjar om tio minuter.",
+    "article": "en"
+  },
+  {
+    "id": "sv-149",
+    "word": "läxa",
+    "partOfSpeech": "noun",
+    "gloss": "homework assignment",
+    "example": "Vi har en läxa till fredag.",
+    "article": "en"
+  },
+  {
+    "id": "sv-150",
+    "word": "öva",
+    "partOfSpeech": "verb",
+    "gloss": "to practise",
+    "example": "Jag övar på svenska varje kväll."
+  },
+  {
+    "id": "sv-151",
+    "word": "förstå",
+    "partOfSpeech": "verb",
+    "gloss": "to understand",
+    "example": "Jag förstår nästan hela texten."
+  },
+  {
+    "id": "sv-152",
+    "word": "upprepa",
+    "partOfSpeech": "verb",
+    "gloss": "to repeat",
+    "example": "Kan du upprepa den sista meningen?"
+  },
+  {
+    "id": "sv-153",
+    "word": "förklara",
+    "partOfSpeech": "verb",
+    "gloss": "to explain",
+    "example": "Kan du förklara vad ordet betyder?"
+  },
+  {
+    "id": "sv-154",
+    "word": "stava",
+    "partOfSpeech": "verb",
+    "gloss": "to spell",
+    "example": "Hur stavar du ditt efternamn?"
+  },
+  {
+    "id": "sv-155",
+    "word": "anteckna",
+    "partOfSpeech": "verb",
+    "gloss": "to take notes",
+    "example": "Jag antecknar medan läraren pratar."
+  },
+  {
+    "id": "sv-156",
+    "word": "sida",
+    "partOfSpeech": "noun",
+    "gloss": "a page",
+    "example": "Öppna boken på sidan tolv.",
+    "article": "en"
+  },
+  {
+    "id": "sv-157",
+    "word": "penna",
+    "partOfSpeech": "noun",
+    "gloss": "a pen",
+    "example": "Kan jag få låna din penna?",
+    "article": "en"
+  },
+  {
+    "id": "sv-158",
+    "word": "kollega",
+    "partOfSpeech": "noun",
+    "gloss": "a colleague",
+    "example": "Min kollega hjälper mig i dag.",
+    "article": "en"
+  },
+  {
+    "id": "sv-159",
+    "word": "börja",
+    "partOfSpeech": "verb",
+    "gloss": "to begin",
+    "example": "Vi börjar jobba klockan åtta."
+  },
+  {
+    "id": "sv-160",
+    "word": "sluta",
+    "partOfSpeech": "verb",
+    "gloss": "to finish for the day",
+    "example": "När slutar du i dag?"
+  },
+  {
+    "id": "sv-161",
+    "word": "sjuk",
+    "partOfSpeech": "adjective",
+    "gloss": "ill",
+    "example": "Jag är sjuk och stannar hemma."
+  },
+  {
+    "id": "sv-162",
+    "word": "förkyld",
+    "partOfSpeech": "adjective",
+    "gloss": "having a cold",
+    "example": "Min dotter är förkyld i dag."
+  },
+  {
+    "id": "sv-163",
+    "word": "hosta",
+    "partOfSpeech": "verb",
+    "gloss": "to cough",
+    "example": "Jag hostar mest på natten."
+  },
+  {
+    "id": "sv-164",
+    "word": "feber",
+    "partOfSpeech": "noun",
+    "gloss": "a fever",
+    "example": "Han har feber och behöver vila.",
+    "article": "en"
+  },
+  {
+    "id": "sv-165",
+    "word": "vila",
+    "partOfSpeech": "verb",
+    "gloss": "to rest",
+    "example": "Jag behöver vila efter promenaden."
+  },
+  {
+    "id": "sv-166",
+    "word": "orka",
+    "partOfSpeech": "verb",
+    "gloss": "to have the energy",
+    "example": "Jag orkar inte laga mat i kväll."
+  },
+  {
+    "id": "sv-167",
+    "word": "pigg",
+    "partOfSpeech": "adjective",
+    "gloss": "energetic",
+    "example": "Jag känner mig pigg efter promenaden."
+  },
+  {
+    "id": "sv-168",
+    "word": "plåster",
+    "partOfSpeech": "noun",
+    "gloss": "an adhesive bandage",
+    "example": "Sätt ett plåster på fingret.",
+    "article": "ett"
+  },
+  {
+    "id": "sv-169",
+    "word": "ha ont",
+    "partOfSpeech": "verb",
+    "gloss": "to be in pain",
+    "example": "Jag har ont i ryggen."
+  },
+  {
+    "id": "sv-170",
+    "word": "bättre",
+    "partOfSpeech": "adjective",
+    "gloss": "better",
+    "example": "Det nya schemat är bättre."
+  },
+  {
+    "id": "sv-171",
+    "word": "däremot",
+    "partOfSpeech": "adverb",
+    "gloss": "by contrast",
+    "example": "I den andra studien fann forskarna däremot ingen skillnad.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-172",
+    "word": "följaktligen",
+    "partOfSpeech": "adverb",
+    "gloss": "consequently",
+    "example": "Underlaget är begränsat och slutsatsen bör följaktligen tolkas försiktigt.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-173",
+    "word": "visserligen",
+    "partOfSpeech": "adverb",
+    "gloss": "admittedly",
+    "example": "Resultatet är visserligen intressant, men urvalet är litet.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-174",
+    "word": "huruvida",
+    "partOfSpeech": "conjunction",
+    "gloss": "whether",
+    "example": "Enkäten visar inte huruvida eleverna ändrade sina vanor.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-175",
+    "word": "belägga",
+    "partOfSpeech": "verb",
+    "gloss": "to substantiate",
+    "example": "Författaren försöker belägga sitt påstående med statistik.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-176",
+    "word": "frågeställning",
+    "partOfSpeech": "noun",
+    "gloss": "a research question",
+    "example": "Textens frågeställning handlar om språkets roll i skolan.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-177",
+    "word": "urval",
+    "partOfSpeech": "noun",
+    "gloss": "a sample (a selected group)",
+    "example": "Urvalet bestod av elever från tre olika skolor.",
+    "level": "advanced",
+    "article": "ett"
+  },
+  {
+    "id": "sv-178",
+    "word": "underlag",
+    "partOfSpeech": "noun",
+    "gloss": "supporting material",
+    "example": "Intervjuerna utgör underlag för rapportens slutsatser.",
+    "level": "advanced",
+    "article": "ett"
+  },
+  {
+    "id": "sv-179",
+    "word": "vederlägga",
+    "partOfSpeech": "verb",
+    "gloss": "to refute",
+    "example": "De nya uppgifterna vederlägger forskarens ursprungliga påstående.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-180",
+    "word": "resonemang",
+    "partOfSpeech": "noun",
+    "gloss": "a line of reasoning",
+    "example": "I sitt resonemang jämför hon två möjliga förklaringar.",
+    "level": "advanced",
+    "article": "ett"
+  },
+  {
+    "id": "sv-181",
+    "word": "tes",
+    "partOfSpeech": "noun",
+    "gloss": "a thesis or main claim",
+    "example": "Talaren formulerar sin tes redan i inledningen.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-182",
+    "word": "belägg",
+    "partOfSpeech": "noun",
+    "gloss": "a piece of evidence",
+    "example": "Studien ger ett tydligt belägg för sambandet.",
+    "level": "advanced",
+    "article": "ett"
+  },
+  {
+    "id": "sv-183",
+    "word": "slutsats",
+    "partOfSpeech": "noun",
+    "gloss": "a conclusion",
+    "example": "Slutsatsen anknyter till frågan i inledningen.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-184",
+    "word": "motargument",
+    "partOfSpeech": "noun",
+    "gloss": "a counterargument",
+    "example": "I nästa stycke bemöter skribenten ett vanligt motargument.",
+    "level": "advanced",
+    "article": "ett"
+  },
+  {
+    "id": "sv-185",
+    "word": "invändning",
+    "partOfSpeech": "noun",
+    "gloss": "an objection",
+    "example": "Hennes främsta invändning gäller hur deltagarna valdes ut.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-186",
+    "word": "nyansera",
+    "partOfSpeech": "verb",
+    "gloss": "to add nuance",
+    "example": "Det andra exemplet nyanserar bilden av förändringen.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-187",
+    "word": "trovärdighet",
+    "partOfSpeech": "noun",
+    "gloss": "credibility",
+    "example": "Vi granskar källans trovärdighet innan vi använder den.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-188",
+    "word": "tillförlitlig",
+    "partOfSpeech": "adjective",
+    "gloss": "reliable",
+    "example": "En ensam intervju är sällan en tillförlitlig grund för en bred slutsats.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-189",
+    "word": "källhänvisning",
+    "partOfSpeech": "noun",
+    "gloss": "a source citation",
+    "example": "Varje direkt citat behöver en tydlig källhänvisning.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-190",
+    "word": "referera",
+    "partOfSpeech": "verb",
+    "gloss": "to report what a source says",
+    "example": "Eleven refererar artikeln med egna ord.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-191",
+    "word": "återge",
+    "partOfSpeech": "verb",
+    "gloss": "to recount or reproduce",
+    "example": "Eleven återger författarens huvudtanke med egna ord.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-192",
+    "word": "parafrasera",
+    "partOfSpeech": "verb",
+    "gloss": "to paraphrase",
+    "example": "Hon parafraserar stycket och anger källan.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-193",
+    "word": "härröra",
+    "partOfSpeech": "verb",
+    "gloss": "to stem from",
+    "example": "Uppgifterna härrör från en undersökning som gjordes i fjol.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-194",
+    "word": "vedertagen",
+    "partOfSpeech": "adjective",
+    "gloss": "generally accepted",
+    "example": "Rapporten använder en vedertagen definition av begreppet.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-195",
+    "word": "utgångspunkt",
+    "partOfSpeech": "noun",
+    "gloss": "a starting point",
+    "example": "En tidigare studie är utgångspunkten för vår jämförelse.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-196",
+    "word": "avgränsa",
+    "partOfSpeech": "verb",
+    "gloss": "to narrow the scope",
+    "example": "Vi avgränsar undersökningen till ett läsår.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-197",
+    "word": "förutsättning",
+    "partOfSpeech": "noun",
+    "gloss": "a prerequisite",
+    "example": "Tillgång till källmaterial är en förutsättning för analysen.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-198",
+    "word": "förbehåll",
+    "partOfSpeech": "noun",
+    "gloss": "a reservation",
+    "example": "Vi godkänner förslaget med förbehållet att kostnaden inte ökar.",
+    "level": "advanced",
+    "article": "ett"
+  },
+  {
+    "id": "sv-199",
+    "word": "förtydliga",
+    "partOfSpeech": "verb",
+    "gloss": "to clarify",
+    "example": "Hon förtydligar sambandet med ett konkret exempel.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-200",
+    "word": "disposition",
+    "partOfSpeech": "noun",
+    "gloss": "a text’s structure",
+    "example": "Textens disposition gör det lätt att följa resonemanget.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-201",
+    "word": "underbygga",
+    "partOfSpeech": "verb",
+    "gloss": "to support with evidence",
+    "example": "Han underbygger slutsatsen med två oberoende källor.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-202",
+    "word": "överväga",
+    "partOfSpeech": "verb",
+    "gloss": "to consider",
+    "example": "Vi behöver överväga en alternativ förklaring.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-203",
+    "word": "framhålla",
+    "partOfSpeech": "verb",
+    "gloss": "to emphasize",
+    "example": "Författaren framhåller att resultaten gäller en liten grupp.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-204",
+    "word": "förespråka",
+    "partOfSpeech": "verb",
+    "gloss": "to advocate",
+    "example": "Vissa debattörer förespråkar en ändring av reglerna.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-205",
+    "word": "ifrågasätta",
+    "partOfSpeech": "verb",
+    "gloss": "to question",
+    "example": "Artikeln ifrågasätter antagandet att alla nås av informationen.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-206",
+    "word": "samstämmig",
+    "partOfSpeech": "adjective",
+    "gloss": "in agreement",
+    "example": "Källorna är samstämmiga om när förändringen började.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-207",
+    "word": "motsägelse",
+    "partOfSpeech": "noun",
+    "gloss": "a contradiction",
+    "example": "Hon upptäcker en motsägelse mellan intervjun och rapporten.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-208",
+    "word": "vederbörande",
+    "partOfSpeech": "pronoun",
+    "gloss": "the person concerned",
+    "example": "Förslaget diskuterades först med vederbörande.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-209",
+    "word": "i viss mån",
+    "partOfSpeech": "adverb",
+    "gloss": "to some extent",
+    "example": "De nya siffrorna stöder i viss mån den tidigare slutsatsen.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-210",
+    "word": "i synnerhet",
+    "partOfSpeech": "adverb",
+    "gloss": "in particular",
+    "example": "Talaren vänder sig i synnerhet till nya studenter.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-211",
+    "word": "således",
+    "partOfSpeech": "adverb",
+    "gloss": "thus",
+    "example": "Mätningarna gjordes på vintern och gäller således inte hela året.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-212",
+    "word": "emellertid",
+    "partOfSpeech": "adverb",
+    "gloss": "however",
+    "example": "Finansieringen var emellertid fortfarande oklar när förslaget godkändes.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-213",
+    "word": "sammantaget",
+    "partOfSpeech": "adverb",
+    "gloss": "taken together",
+    "example": "Sammantaget tyder källorna på att förändringen skedde gradvis.",
+    "level": "advanced"
+  },
+  {
+    "id": "sv-214",
+    "word": "innebörd",
+    "partOfSpeech": "noun",
+    "gloss": "meaning or implication",
+    "example": "Ordets innebörd blir tydligare i det andra citatet.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-215",
+    "word": "tolkning",
+    "partOfSpeech": "noun",
+    "gloss": "an interpretation",
+    "example": "Hennes tolkning bygger på romanens återkommande motiv.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-216",
+    "word": "gestaltning",
+    "partOfSpeech": "noun",
+    "gloss": "a depiction",
+    "example": "Romanens gestaltning av ensamhet bygger på få repliker.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-217",
+    "word": "berättarperspektiv",
+    "partOfSpeech": "noun",
+    "gloss": "a narrative point of view",
+    "example": "Novellens berättarperspektiv begränsar vad läsaren vet om huvudpersonen.",
+    "level": "advanced",
+    "article": "ett"
+  },
+  {
+    "id": "sv-218",
+    "word": "språkbruk",
+    "partOfSpeech": "noun",
+    "gloss": "language use",
+    "example": "Forskaren jämför språkbruk i privata och offentliga sammanhang.",
+    "level": "advanced",
+    "article": "ett"
+  },
+  {
+    "id": "sv-219",
+    "word": "stilnivå",
+    "partOfSpeech": "noun",
+    "gloss": "a linguistic register",
+    "example": "En vetenskaplig text kräver ofta en formell stilnivå.",
+    "level": "advanced",
+    "article": "en"
+  },
+  {
+    "id": "sv-220",
+    "word": "tesdrivande",
+    "partOfSpeech": "adjective",
+    "gloss": "driven by a central claim",
+    "example": "En tesdrivande text bygger sina stycken kring ett tydligt påstående.",
+    "level": "advanced"
+  }
+]

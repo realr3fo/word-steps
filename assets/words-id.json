@@ -1,0 +1,252 @@
+[
+  {
+    "id": "id-001",
+    "word": "halo",
+    "partOfSpeech": "expression",
+    "gloss": "hello",
+    "example": "Halo, apa kabar?"
+  },
+  {
+    "id": "id-002",
+    "word": "terima kasih",
+    "partOfSpeech": "expression",
+    "gloss": "thank you",
+    "example": "Terima kasih atas bantuannya."
+  },
+  {
+    "id": "id-003",
+    "word": "tolong",
+    "partOfSpeech": "expression",
+    "gloss": "please / help",
+    "example": "Tolong tutup pintu itu.",
+    "note": "Use to ask someone to do something or to call for help."
+  },
+  {
+    "id": "id-004",
+    "word": "ya",
+    "partOfSpeech": "adverb",
+    "gloss": "yes",
+    "example": "Ya, saya mengerti."
+  },
+  {
+    "id": "id-005",
+    "word": "tidak",
+    "partOfSpeech": "adverb",
+    "gloss": "no / not",
+    "example": "Tidak, saya belum makan."
+  },
+  {
+    "id": "id-006",
+    "word": "selamat pagi",
+    "partOfSpeech": "expression",
+    "gloss": "good morning",
+    "example": "Selamat pagi, Bu."
+  },
+  {
+    "id": "id-007",
+    "word": "apa kabar",
+    "partOfSpeech": "expression",
+    "gloss": "how are you?",
+    "example": "Apa kabar hari ini?"
+  },
+  {
+    "id": "id-008",
+    "word": "maaf",
+    "partOfSpeech": "expression",
+    "gloss": "sorry / excuse me",
+    "example": "Maaf, saya terlambat."
+  },
+  {
+    "id": "id-009",
+    "word": "sampai jumpa",
+    "partOfSpeech": "expression",
+    "gloss": "see you",
+    "example": "Sampai jumpa besok."
+  },
+  {
+    "id": "id-010",
+    "word": "permisi",
+    "partOfSpeech": "expression",
+    "gloss": "excuse me",
+    "example": "Permisi, di mana toilet?",
+    "note": "A polite way to get someone’s attention or ask to pass."
+  },
+  {
+    "id": "id-011",
+    "word": "air",
+    "partOfSpeech": "noun",
+    "gloss": "water",
+    "example": "Saya mau minum air."
+  },
+  {
+    "id": "id-012",
+    "word": "nasi",
+    "partOfSpeech": "noun",
+    "gloss": "cooked rice",
+    "example": "Saya makan nasi setiap hari."
+  },
+  {
+    "id": "id-013",
+    "word": "teh",
+    "partOfSpeech": "noun",
+    "gloss": "tea",
+    "example": "Teh ini masih panas."
+  },
+  {
+    "id": "id-014",
+    "word": "kopi",
+    "partOfSpeech": "noun",
+    "gloss": "coffee",
+    "example": "Ayah sedang minum kopi."
+  },
+  {
+    "id": "id-015",
+    "word": "roti",
+    "partOfSpeech": "noun",
+    "gloss": "bread",
+    "example": "Saya beli roti untuk sarapan."
+  },
+  {
+    "id": "id-016",
+    "word": "bus",
+    "partOfSpeech": "noun",
+    "gloss": "bus",
+    "example": "Kami naik bus ke kota."
+  },
+  {
+    "id": "id-017",
+    "word": "kereta",
+    "partOfSpeech": "noun",
+    "gloss": "train",
+    "example": "Kereta sudah tiba."
+  },
+  {
+    "id": "id-018",
+    "word": "stasiun",
+    "partOfSpeech": "noun",
+    "gloss": "train station",
+    "example": "Stasiun dekat dari sini."
+  },
+  {
+    "id": "id-019",
+    "word": "tiket",
+    "partOfSpeech": "noun",
+    "gloss": "ticket",
+    "example": "Saya sudah punya tiket."
+  },
+  {
+    "id": "id-020",
+    "word": "jalan",
+    "partOfSpeech": "noun",
+    "gloss": "road / street",
+    "example": "Jalan ini sempit."
+  },
+  {
+    "id": "id-021",
+    "word": "toko",
+    "partOfSpeech": "noun",
+    "gloss": "shop / store",
+    "example": "Toko itu buka pagi."
+  },
+  {
+    "id": "id-022",
+    "word": "harga",
+    "partOfSpeech": "noun",
+    "gloss": "price",
+    "example": "Berapa harga buku ini?"
+  },
+  {
+    "id": "id-023",
+    "word": "uang",
+    "partOfSpeech": "noun",
+    "gloss": "money",
+    "example": "Saya tidak membawa uang tunai."
+  },
+  {
+    "id": "id-024",
+    "word": "murah",
+    "partOfSpeech": "adjective",
+    "gloss": "cheap / inexpensive",
+    "example": "Tas ini murah."
+  },
+  {
+    "id": "id-025",
+    "word": "mahal",
+    "partOfSpeech": "adjective",
+    "gloss": "expensive",
+    "example": "Sepatu itu terlalu mahal."
+  },
+  {
+    "id": "id-026",
+    "word": "berapa",
+    "partOfSpeech": "question word",
+    "gloss": "how much / how many",
+    "example": "Berapa orang yang datang?"
+  },
+  {
+    "id": "id-027",
+    "word": "di mana",
+    "partOfSpeech": "question word",
+    "gloss": "where",
+    "example": "Di mana halte bus?"
+  },
+  {
+    "id": "id-028",
+    "word": "makan",
+    "partOfSpeech": "verb",
+    "gloss": "to eat",
+    "example": "Mari makan bersama."
+  },
+  {
+    "id": "id-029",
+    "word": "minum",
+    "partOfSpeech": "verb",
+    "gloss": "to drink",
+    "example": "Adik sedang minum susu."
+  },
+  {
+    "id": "id-030",
+    "word": "beli",
+    "partOfSpeech": "verb",
+    "gloss": "to buy",
+    "example": "Saya mau beli pisang.",
+    "note": "Common in conversation. Membeli is the full form."
+  },
+  {
+    "id": "id-031",
+    "word": "pergi",
+    "partOfSpeech": "verb",
+    "gloss": "to go / leave",
+    "example": "Dia pergi ke pasar."
+  },
+  {
+    "id": "id-032",
+    "word": "datang",
+    "partOfSpeech": "verb",
+    "gloss": "to come / arrive",
+    "example": "Tamu akan datang besok."
+  },
+  {
+    "id": "id-033",
+    "word": "lihat",
+    "partOfSpeech": "verb",
+    "gloss": "to see / look",
+    "example": "Lihat papan itu.",
+    "note": "Lihat works as a command. Melihat is the full verb form."
+  },
+  {
+    "id": "id-034",
+    "word": "mau",
+    "partOfSpeech": "verb",
+    "gloss": "to want / intend to",
+    "example": "Saya mau pesan kopi.",
+    "note": "Common in conversation. In more formal contexts, use ingin for “want”."
+  },
+  {
+    "id": "id-035",
+    "word": "bisa",
+    "partOfSpeech": "verb",
+    "gloss": "can / be able to",
+    "example": "Saya bisa berenang."
+  }
+]
